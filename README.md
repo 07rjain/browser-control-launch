@@ -77,3 +77,7 @@ Product claims were checked against the public Chrome Web Store description and 
 - Abstract Kyoto landscape: original CSS illustration; the example site and travel task are fictional.
 
 The copy explains the separate local companion and eligible account requirements. It distinguishes Auto review from Full access, says memory is opt-in and local, and links the official privacy policy and support guide. The marketing website uses Vercel Web Analytics through `@vercel/analytics/react` in `src/main.tsx`; visitor reports are available in the Vercel project's Analytics tab. The extension's analytics behavior is unchanged. No form backend, fabricated testimonials, or usage metrics were added. The site is deployed on Vercel with the custom domain `browser-control.subdomain.wtf`.
+
+## License
+
+The source code for this website and demo is available under the [MIT License](LICENSE). Third-party dependencies and assets retain their own licenses.
